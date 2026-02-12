@@ -63,6 +63,29 @@
                 <li>智慧健康管理平台基础界面搭建</li>
               </ol>
             </el-collapse-item>
+            <el-collapse-item title="v1.0.1 - 2026-02-12">
+              <ol>
+                <li>智慧健康管理平台功能模块创建</li>
+                <li>智慧健康管理平台整体UI美化</li>
+              </ol>
+            </el-collapse-item>
+          </el-collapse>
+        </el-card>
+      </el-col>
+      <el-col :xs="24" :sm="24" :md="12" :lg="8">
+        <el-card class="update-log">
+          <template v-slot:header>
+            <div class="clearfix">
+              <span>项目特色</span>
+            </div>
+          </template>
+          <el-collapse accordion>
+            <el-collapse-item title="基于AI agent的智能聊天模型">
+              <ol>
+                <li>基于AI agent的智能聊天模型，提供个性化的健康建议和支持。</li>
+                <li>用户可以通过与AI agent的交互，获取实时的健康建议、风险评估和个性化健康方案。</li>
+              </ol>
+            </el-collapse-item>
           </el-collapse>
         </el-card>
       </el-col>
